@@ -7,5 +7,6 @@ slider:
     js/par_swiper.js: {}
     js/swiper-bundle.min.js: {}
   dependencies:
+    - core/once
     - core/jquery
     - core/drupalSettings
